@@ -7,8 +7,10 @@
 ex. feat/create-main-view-model, fix/user-api-error
 
 
-### 2. Label 적용 및 Assign
-타입에 해당하는 Label 적용 및 이슈 담당자 Assign
+### 2. 이슈 옵션 적용
+kovel-app-project 내의 이슈로 설정  
+타입에 해당하는 Label 적용  
+이슈 담당자 Assign
 
 
 ### 3. 브랜치 생성 후 작업
