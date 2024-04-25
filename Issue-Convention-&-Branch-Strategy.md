@@ -1,1 +1,23 @@
-.
+## 작업 순서
+
+### 1. 이슈 생성
+이슈 이름은 {type}/{커밋 메시지(영어)}
+이슈는 To do 상태
+
+ex. feat/create-main-view-model, fix/user-api-error
+
+
+### 2. Label 적용 및 Assign
+타입에 해당하는 Label 적용 및 이슈 담당자 Assign
+
+
+### 3. 브랜치 생성 후 작업
+dev 브랜치에서 pull + checkout 후 작업
+이슈는 On progress 상태
+작업 완료 후 push
+
+
+### 4. Pull Request
+작업 완료 후 Pull Request 보내고 본인이 merge  
+가감없이 PR에 의견 남기기
+이슈는 Done 상태
