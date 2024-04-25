@@ -4,13 +4,15 @@
 
 **lib**
   - **config**
-    - route
 
   - **data**
     - data_source
     - dto
     - mapper
     - repository_impl
+
+  - di
+    - di_setup
 
   - **domain**
     - model
