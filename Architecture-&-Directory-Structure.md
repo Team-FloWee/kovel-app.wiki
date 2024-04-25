@@ -12,7 +12,6 @@
     - repository_impl
 
   - di
-    - di_setup
 
   - **domain**
     - model
@@ -24,4 +23,5 @@
     - {page}
       - components
       - screen
+      - state
       - view_model
