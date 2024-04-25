@@ -1,4 +1,6 @@
-Welcome to the kovel-app wiki!
+# Kovel
+
+### 외국인을 위한 여행 앱, 코벨 (Kovel)입니다.<br><br>
 
 
 아키텍쳐 & 디렉토리 구조 : https://github.com/Team-FloWee/kovel-app/wiki/Architecture-&-Directory-Structure
