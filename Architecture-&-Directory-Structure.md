@@ -1,11 +1,12 @@
-**assets**
+```yaml
+assets
   - images
   - fonts
 
-**lib**
-  - **config**
+lib
+  - config
 
-  - **data**
+  - data
     - data_source
     - dto
     - mapper
@@ -13,15 +14,16 @@
 
   - di
 
-  - **domain**
+  - domain
     - model
     - repository
     - use_case
 
-  - **presentation**
+  - presentation
     - components
     - {page}
       - components
       - screen
       - state
       - view_model
+```
