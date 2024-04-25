@@ -6,3 +6,5 @@ Welcome to the kovel-app wiki!
 코드 컨벤션 : https://github.com/Team-FloWee/kovel-app/wiki/Code-Convention
 
 커밋 메시지 컨벤션 : https://github.com/Team-FloWee/kovel-app/wiki/Commit-Message-Convention
+
+이슈 컨벤션 & 브랜치 전략 : https://github.com/Team-FloWee/kovel-app/wiki/Issue-Convention-&-Branch-Strategy
