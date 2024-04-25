@@ -2,7 +2,7 @@
 
 ### 1. 이슈 생성
 이슈 이름은 {type}/{커밋 메시지(영어)}
-이슈는 To do 상태
+이슈는 Todo 상태
 
 ex. feat/create-main-view-model, fix/user-api-error
 
