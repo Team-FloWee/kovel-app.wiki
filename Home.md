@@ -1,4 +1,4 @@
-# Kovel
+# Kovel
 
 ### 외국인을 위한 여행 앱, 코블(Kovel)입니다.<br><br>
 
