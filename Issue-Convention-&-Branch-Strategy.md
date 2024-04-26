@@ -20,7 +20,7 @@ dev 브랜치에서 pull + checkout 후 작업
 
 
 ### 4. Pull Request
-작업 완료 후 Pull Request 
-가감없이 PR에 의견 남기기
-3명 이상 OK 코멘트가 있을 시 merge
-이슈는 Done 상태
+작업 완료 후 Pull Request  
+가감없이 PR에 의견 남기기  
+공동 작업원 제외 2명 이상 OK 코멘트가 있을 시 merge  
+이슈는 Done 상태  
